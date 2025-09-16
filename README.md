@@ -20,3 +20,9 @@
 6.Конец
 
 <h3>Блок-схема</h3>
+
+<img width="342" height="858" alt="image" src="https://github.com/user-attachments/assets/ee7afb63-f0b2-45b1-bff1-481b61c9b476" />
+
+<h1>Решение задачи</h1>
+
+<img width="565" height="190" alt="image" src="https://github.com/user-attachments/assets/0cbb705c-0586-4fe8-a89d-433d62dadfac" />
